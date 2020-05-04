@@ -15,3 +15,5 @@
   * 용어2-1
 # 문서 링크
 [Test] (http://github.com/choimehee/study)
+[미생성 문서1] (http:github.com/choimehee/study/wiki/미생성)
+[[미생성문서2]]
